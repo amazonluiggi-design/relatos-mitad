@@ -110,3 +110,6 @@ export const REELS = [
   "cierre": "Historia completa en el canal"
  }
 ];
+
+// reel nuevo 2026-11-28
+REELS.push({"id":"reel4","gancho":"¿Qué cargó el barco antes de la traición?","escenas":["c2","c3","x1","x2","z2"],"cierre":"La leyenda completa en el canal"});

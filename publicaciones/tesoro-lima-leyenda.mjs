@@ -46,3 +46,7 @@ export const YOUTUBE = {
 };
 YOUTUBE.largo = { titulo: "El Tesoro de Lima: la leyenda del oro enterrado en la Isla del Coco", etiquetas: ["tesoro de lima","isla del coco","leyendas","misterio"],
   descripcion: (capitulos) => "La leyenda del Tesoro de Lima, contada como leyenda: nada está confirmado. Las imágenes son recreaciones generadas con IA." + "\n\n" + capitulos };
+
+// reel nuevo 2026-11-28
+PUBLICACION.reels.push({"archivo":"out/tesoro-lima-leyenda-reel4.mp4","cuando":"2026-12-01T16:00:00-05:00","texto":"Según la tradición, el capitán cargó oro, joyas y objetos de iglesias antes de la traición. ¿Crees que sigue escondido? Sí o no, cuéntame en los comentarios. #TesoroDeLima #Leyendas #Tesoros #Misterio"});
+YOUTUBE.reels.push({"titulo":"¿Qué cargó el barco antes de la traición? Tesoro de Lima #shorts"});
