@@ -80,3 +80,7 @@ YOUTUBE.reels.push({"titulo":"¿Cuánto oro hay en el fondo de la laguna de Guat
 // reel nuevo 2026-11-28
 PUBLICACION.reels.push({"archivo":"out/el-dorado-reel9.mp4","cuando":"2026-12-06T12:30:00-05:00","texto":"Dicen que el hombre dorado de la laguna de Guatavita existió. ¿Era un rey o solo una leyenda? Elige en los comentarios: rey o leyenda. #ElDorado #Guatavita #LeyendasEcuador #Tesoros"});
 YOUTUBE.reels.push({"titulo":"¿Quién era el hombre dorado de la laguna de Guatavita? #shorts"});
+
+// reel nuevo 2026-11-28
+PUBLICACION.reels.push({"archivo":"out/el-dorado-reel10.mp4","cuando":"2026-12-07T12:30:00-05:00","texto":"Según la crónica de Juan Rodríguez Freyle, del siglo XVII, así preparaban al nuevo cacique de Guatavita: resina y polvo de oro. ¿Crees que todavía queda oro en el fondo de la laguna? Responde sí o no. #ElDorado #Leyendas #Tesoros #Historia"});
+YOUTUBE.reels.push({"titulo":"¿Qué le untaban al cacique antes de subir a la balsa? #shorts"});

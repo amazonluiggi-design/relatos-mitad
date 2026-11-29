@@ -94,3 +94,6 @@ REELS.push({"id":"reel8","gancho":"¿Cuánto oro hay en el fondo de la laguna?",
 
 // reel nuevo 2026-11-28
 REELS.push({"id":"reel9","gancho":"¿Quién era el hombre dorado de la laguna?","escenas":["c3","c4","c5","c6","z1"],"cierre":"Historia completa en el canal"});
+
+// reel nuevo 2026-11-28
+REELS.push({"id":"reel10","gancho":"¿Qué le untaban al cacique antes de la balsa?","escenas":["g1","c2","c3","c5","z1"],"cierre":"Historia completa en el canal"});
