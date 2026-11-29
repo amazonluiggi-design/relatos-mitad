@@ -113,3 +113,6 @@ export const REELS = [
 
 // reel nuevo 2026-11-28
 REELS.push({"id":"reel4","gancho":"¿Qué cargó el barco antes de la traición?","escenas":["c2","c3","x1","x2","z2"],"cierre":"La leyenda completa en el canal"});
+
+// reel nuevo 2026-11-29
+REELS.push({"id":"reel5","gancho":"¿Dónde dicen que enterraron los cofres de Lima?","escenas":["g1","c2","x1","x2","z2"],"cierre":"Historia completa en el canal"});
