@@ -84,3 +84,7 @@ YOUTUBE.reels.push({"titulo":"¿Quién era el hombre dorado de la laguna de Guat
 // reel nuevo 2026-11-28
 PUBLICACION.reels.push({"archivo":"out/el-dorado-reel10.mp4","cuando":"2026-12-07T12:30:00-05:00","texto":"Según la crónica de Juan Rodríguez Freyle, del siglo XVII, así preparaban al nuevo cacique de Guatavita: resina y polvo de oro. ¿Crees que todavía queda oro en el fondo de la laguna? Responde sí o no. #ElDorado #Leyendas #Tesoros #Historia"});
 YOUTUBE.reels.push({"titulo":"¿Qué le untaban al cacique antes de subir a la balsa? #shorts"});
+
+// reel nuevo 2026-11-29
+PUBLICACION.reels.push({"archivo":"out/el-dorado-reel11.mp4","cuando":"2026-12-02T16:00:00-05:00","texto":"En 1580 abrieron un corte en el cráter de Guatavita para bajar el agua y buscar oro. Las paredes se vinieron abajo y el proyecto terminó ahí. ¿Crees que todavía queda oro en el fondo? Responde SÍ o NO. #ElDorado #Guatavita #Leyendas #Colombia"});
+YOUTUBE.reels.push({"titulo":"El corte que bajó la laguna de El Dorado: ¿qué pasó después? #shorts"});

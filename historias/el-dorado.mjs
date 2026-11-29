@@ -97,3 +97,6 @@ REELS.push({"id":"reel9","gancho":"¿Quién era el hombre dorado de la laguna?",
 
 // reel nuevo 2026-11-28
 REELS.push({"id":"reel10","gancho":"¿Qué le untaban al cacique antes de la balsa?","escenas":["g1","c2","c3","c5","z1"],"cierre":"Historia completa en el canal"});
+
+// reel nuevo 2026-11-29
+REELS.push({"id":"reel11","gancho":"El corte que bajó la laguna se derrumbó","escenas":["v4","v5","v6","z2"],"cierre":"Historia completa en el canal"});
