@@ -88,3 +88,7 @@ YOUTUBE.reels.push({"titulo":"¿Qué le untaban al cacique antes de subir a la b
 // reel nuevo 2026-11-29
 PUBLICACION.reels.push({"archivo":"out/el-dorado-reel11.mp4","cuando":"2026-12-02T16:00:00-05:00","texto":"En 1580 abrieron un corte en el cráter de Guatavita para bajar el agua y buscar oro. Las paredes se vinieron abajo y el proyecto terminó ahí. ¿Crees que todavía queda oro en el fondo? Responde SÍ o NO. #ElDorado #Guatavita #Leyendas #Colombia"});
 YOUTUBE.reels.push({"titulo":"El corte que bajó la laguna de El Dorado: ¿qué pasó después? #shorts"});
+
+// reel nuevo 2026-11-30
+PUBLICACION.reels.push({"archivo":"out/el-dorado-reel12.mp4","cuando":"2026-12-03T16:00:00-05:00","texto":"Un cronista del siglo XVII describió el ritual de la laguna de Guatavita. ¿Crees que el oro de la ceremonia sigue en el fondo? Cuéntanos en los comentarios. #ElDorado #Leyendas #Tesoros #Ecuador"});
+YOUTUBE.reels.push({"titulo":"Según la crónica, lavaban el oro en la laguna: ¿qué era El Dorado? #shorts"});

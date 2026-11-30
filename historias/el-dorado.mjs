@@ -100,3 +100,6 @@ REELS.push({"id":"reel10","gancho":"¿Qué le untaban al cacique antes de la bal
 
 // reel nuevo 2026-11-29
 REELS.push({"id":"reel11","gancho":"El corte que bajó la laguna se derrumbó","escenas":["v4","v5","v6","z2"],"cierre":"Historia completa en el canal"});
+
+// reel nuevo 2026-11-30
+REELS.push({"id":"reel12","gancho":"Según la crónica, lavaban el oro en la laguna","escenas":["c1","c3","c5","z1"],"cierre":"Historia completa en el canal"});
