@@ -158,3 +158,7 @@ YOUTUBE.reels.push({"titulo":"¿Qué se tragó al fraile en la montaña del oro?
 // reel nuevo 2026-11-25
 PUBLICACION.reels.push({"archivo":"out/llanganates-reel26.mp4","cuando":"2026-12-04T12:30:00-05:00","texto":"Dos marineros británicos dijeron haber hallado una cueva con oro en los Llanganates. ¿Qué pasó con ellos después? Según las cartas de Blake, que muchos consideran una invención. ¿Tú qué crees? #Llanganates #LeyendasEcuador #TesorosPerdidos #Ecuador"});
 YOUTUBE.reels.push({"titulo":"¿Qué pasó con Blake después de la cueva de oro? #shorts"});
+
+// reel nuevo 2026-12-02
+PUBLICACION.reels.push({"archivo":"out/llanganates-reel27.mp4","cuando":"2026-12-09T12:30:00-05:00","texto":"Según las cartas atribuidas al capitán Blake, el oro de los Llanganates estaba en una cueva. Para muchos son una invención. ¿Crees que son verdad o invención? Responde: verdad o invención. #Llanganates #LeyendasEcuador #TesoroInca"});
+YOUTUBE.reels.push({"titulo":"¿Qué le pasó a Chapman en la montaña según las cartas de Blake? #shorts"});

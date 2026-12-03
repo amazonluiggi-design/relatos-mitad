@@ -156,3 +156,6 @@ REELS.push({"id":"reel25","gancho":"¿Qué se tragó al fraile en la montaña?",
 
 // reel nuevo 2026-11-25
 REELS.push({"id":"reel26","gancho":"¿Qué pasó con Blake después de la cueva?","escenas":["i2","i3","i6","i7","c1"],"cierre":"Llanganates completo en el canal"});
+
+// reel nuevo 2026-12-02
+REELS.push({"id":"reel27","gancho":"Según Blake, Chapman murió… y él nunca volvió","escenas":["i2","i3","i4","i6","i7"],"cierre":"Historia completa en el canal"});
