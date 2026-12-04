@@ -54,3 +54,7 @@ YOUTUBE.reels.push({"titulo":"¿Qué cargó el barco antes de la traición? Teso
 // reel nuevo 2026-11-29
 PUBLICACION.reels.push({"archivo":"out/tesoro-lima-leyenda-reel5.mp4","cuando":"2026-12-08T12:30:00-05:00","texto":"Según la tradición, el oro de Lima terminó escondido en una isla del Pacífico. ¿Crees que siguen ahí? Responde SÍ o NO en los comentarios. #TesoroDeLima #Leyendas #Misterio #Ecuador"});
 YOUTUBE.reels.push({"titulo":"¿Dónde dicen que enterraron los cofres de Lima? #shorts"});
+
+// reel nuevo 2026-12-04
+PUBLICACION.reels.push({"archivo":"out/tesoro-lima-leyenda-reel6.mp4","cuando":"2026-12-10T12:30:00-05:00","texto":"Según el relato, Lima embarcó oro, joyas y objetos de las iglesias para ponerlos a salvo. ¿Crees que existió? Responde SÍ o NO. #TesoroDeLima #Leyendas #MisteriosDeAmerica"});
+YOUTUBE.reels.push({"titulo":"¿Qué oro escondió Lima según el relato, antes de la guerra? #shorts"});
