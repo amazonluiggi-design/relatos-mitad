@@ -92,3 +92,7 @@ YOUTUBE.reels.push({"titulo":"El corte que bajó la laguna de El Dorado: ¿qué 
 // reel nuevo 2026-11-30
 PUBLICACION.reels.push({"archivo":"out/el-dorado-reel12.mp4","cuando":"2026-12-03T16:00:00-05:00","texto":"Un cronista del siglo XVII describió el ritual de la laguna de Guatavita. ¿Crees que el oro de la ceremonia sigue en el fondo? Cuéntanos en los comentarios. #ElDorado #Leyendas #Tesoros #Ecuador"});
 YOUTUBE.reels.push({"titulo":"Según la crónica, lavaban el oro en la laguna: ¿qué era El Dorado? #shorts"});
+
+// reel nuevo 2026-12-06
+PUBLICACION.reels.push({"archivo":"out/el-dorado-reel13.mp4","cuando":"2026-12-11T12:30:00-05:00","texto":"Para los muiscas, el oro era un material sagrado, el brillo del sol que se ofrecía a los dioses, no dinero. ¿Te imaginas ese oro en el fondo de la laguna? ¿Lo considerarías un tesoro o una ofrenda? Cuéntame en comentarios. #ElDorado #Muiscas #Guatavita #Leyendas"});
+YOUTUBE.reels.push({"titulo":"¿Para qué usaban los muiscas el oro de la laguna Guatavita? #shorts"});

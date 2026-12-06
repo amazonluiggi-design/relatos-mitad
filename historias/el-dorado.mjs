@@ -103,3 +103,6 @@ REELS.push({"id":"reel11","gancho":"El corte que bajó la laguna se derrumbó","
 
 // reel nuevo 2026-11-30
 REELS.push({"id":"reel12","gancho":"Según la crónica, lavaban el oro en la laguna","escenas":["c1","c3","c5","z1"],"cierre":"Historia completa en el canal"});
+
+// reel nuevo 2026-12-06
+REELS.push({"id":"reel13","gancho":"Para los muiscas, el oro no era dinero","escenas":["m1","m2","m3","c1","c2"],"cierre":"¿Qué crees que pasaba después? Historia completa en el canal"});
