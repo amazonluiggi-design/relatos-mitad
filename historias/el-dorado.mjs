@@ -106,3 +106,6 @@ REELS.push({"id":"reel12","gancho":"Según la crónica, lavaban el oro en la lag
 
 // reel nuevo 2026-12-06
 REELS.push({"id":"reel13","gancho":"Para los muiscas, el oro no era dinero","escenas":["m1","m2","m3","c1","c2"],"cierre":"¿Qué crees que pasaba después? Historia completa en el canal"});
+
+// reel nuevo 2026-12-07
+REELS.push({"id":"reel14","gancho":"Un cronista contó cómo se hundía el cacique","escenas":["c1","c2","c3","c4","c5"],"cierre":"¿Qué crees que pasó con ese oro? Historia completa en el can"});

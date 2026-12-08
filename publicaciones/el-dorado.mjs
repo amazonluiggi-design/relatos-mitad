@@ -96,3 +96,7 @@ YOUTUBE.reels.push({"titulo":"Según la crónica, lavaban el oro en la laguna: �
 // reel nuevo 2026-12-06
 PUBLICACION.reels.push({"archivo":"out/el-dorado-reel13.mp4","cuando":"2026-12-11T12:30:00-05:00","texto":"Para los muiscas, el oro era un material sagrado, el brillo del sol que se ofrecía a los dioses, no dinero. ¿Te imaginas ese oro en el fondo de la laguna? ¿Lo considerarías un tesoro o una ofrenda? Cuéntame en comentarios. #ElDorado #Muiscas #Guatavita #Leyendas"});
 YOUTUBE.reels.push({"titulo":"¿Para qué usaban los muiscas el oro de la laguna Guatavita? #shorts"});
+
+// reel nuevo 2026-12-07
+PUBLICACION.reels.push({"archivo":"out/el-dorado-reel14.mp4","cuando":"2026-12-10T22:00:00-05:00","texto":"Según la crónica de Juan Rodríguez Freyle, así se preparaba un nuevo cacique muisca antes de llegar a la laguna de Guatavita. ¿Tú qué crees que llevaban al centro del agua? Escríbelo en los comentarios. #ElDorado #Muiscas #Leyendas"});
+YOUTUBE.reels.push({"titulo":"Guatavita: ¿cómo se preparaba el cacique dorado antes de la laguna? #shorts"});
