@@ -109,3 +109,6 @@ REELS.push({"id":"reel13","gancho":"Para los muiscas, el oro no era dinero","esc
 
 // reel nuevo 2026-12-07
 REELS.push({"id":"reel14","gancho":"Un cronista contó cómo se hundía el cacique","escenas":["c1","c2","c3","c4","c5"],"cierre":"¿Qué crees que pasó con ese oro? Historia completa en el can"});
+
+// reel nuevo 2026-12-10
+REELS.push({"id":"reel15","gancho":"Vaciaron la laguna, y el lodo los detuvo","escenas":["u1","u2","u3","z2"],"cierre":"Historia completa en el canal"});

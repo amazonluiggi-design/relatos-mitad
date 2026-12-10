@@ -100,3 +100,7 @@ YOUTUBE.reels.push({"titulo":"¿Para qué usaban los muiscas el oro de la laguna
 // reel nuevo 2026-12-07
 PUBLICACION.reels.push({"archivo":"out/el-dorado-reel14.mp4","cuando":"2026-12-10T22:00:00-05:00","texto":"Según la crónica de Juan Rodríguez Freyle, así se preparaba un nuevo cacique muisca antes de llegar a la laguna de Guatavita. ¿Tú qué crees que llevaban al centro del agua? Escríbelo en los comentarios. #ElDorado #Muiscas #Leyendas"});
 YOUTUBE.reels.push({"titulo":"Guatavita: ¿cómo se preparaba el cacique dorado antes de la laguna? #shorts"});
+
+// reel nuevo 2026-12-10
+PUBLICACION.reels.push({"archivo":"out/el-dorado-reel15.mp4","cuando":"2026-12-12T12:30:00-05:00","texto":"Intentaron vaciar la laguna de Guatavita con máquinas, y el fondo se volvió lodo. ¿Crees que todavía queda oro ahí? Responde SÍ o NO. #ElDorado #Guatavita #Leyendas #Colombia"});
+YOUTUBE.reels.push({"titulo":"La laguna de Guatavita: ¿por qué no pudieron vaciarla? #shorts"});
