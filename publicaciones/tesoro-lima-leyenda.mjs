@@ -58,3 +58,7 @@ YOUTUBE.reels.push({"titulo":"¿Dónde dicen que enterraron los cofres de Lima? 
 // reel nuevo 2026-12-04
 PUBLICACION.reels.push({"archivo":"out/tesoro-lima-leyenda-reel6.mp4","cuando":"2026-12-10T12:30:00-05:00","texto":"Según el relato, Lima embarcó oro, joyas y objetos de las iglesias para ponerlos a salvo. ¿Crees que existió? Responde SÍ o NO. #TesoroDeLima #Leyendas #MisteriosDeAmerica"});
 YOUTUBE.reels.push({"titulo":"¿Qué oro escondió Lima según el relato, antes de la guerra? #shorts"});
+
+// reel nuevo 2026-12-11
+PUBLICACION.reels.push({"archivo":"out/tesoro-lima-leyenda-reel7.mp4","cuando":"2026-12-13T12:30:00-05:00","texto":"Cuentan que el oro de Lima acabó enterrado en una isla del Pacífico. ¿Tú crees que existió? Responde SÍ o NO en los comentarios. #TesoroDeLima #Leyendas #Misterio #Tesoros"});
+YOUTUBE.reels.push({"titulo":"¿Dónde quedó el oro de Lima? La leyenda del Pacífico #shorts"});
