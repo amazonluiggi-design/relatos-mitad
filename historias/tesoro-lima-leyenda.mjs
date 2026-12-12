@@ -122,3 +122,6 @@ REELS.push({"id":"reel6","gancho":"Según el relato, Lima mandó su oro en secre
 
 // reel nuevo 2026-12-11
 REELS.push({"id":"reel7","gancho":"Cuentan que el oro de Lima acabó enterrado","escenas":["c2","x1","x2","x4"],"cierre":"Historia completa en el canal"});
+
+// reel nuevo 2026-12-12
+REELS.push({"id":"reel8","gancho":"Dicen que Thompson huyó con el oro de Lima","escenas":["c2","c3","x4","z2"],"cierre":"Historia completa en el canal"});

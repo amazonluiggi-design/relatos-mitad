@@ -62,3 +62,7 @@ YOUTUBE.reels.push({"titulo":"¿Qué oro escondió Lima según el relato, antes 
 // reel nuevo 2026-12-11
 PUBLICACION.reels.push({"archivo":"out/tesoro-lima-leyenda-reel7.mp4","cuando":"2026-12-13T12:30:00-05:00","texto":"Cuentan que el oro de Lima acabó enterrado en una isla del Pacífico. ¿Tú crees que existió? Responde SÍ o NO en los comentarios. #TesoroDeLima #Leyendas #Misterio #Tesoros"});
 YOUTUBE.reels.push({"titulo":"¿Dónde quedó el oro de Lima? La leyenda del Pacífico #shorts"});
+
+// reel nuevo 2026-12-12
+PUBLICACION.reels.push({"archivo":"out/tesoro-lima-leyenda-reel8.mp4","cuando":"2026-12-14T12:30:00-05:00","texto":"Según el relato, el oro de Lima salió escondido en un barco con el capitán William Thompson. ¿Crees que existió, o es solo leyenda? Responde sí o no. #TesoroDeLima #Leyendas #Misterio"});
+YOUTUBE.reels.push({"titulo":"¿Qué oro se llevó Thompson de Lima, según la leyenda? #shorts"});
